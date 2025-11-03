@@ -30,8 +30,7 @@ This multi-model strategy ensures high detection accuracy across varying pipelin
 ## ⚡ Installation
 1. Clone the repository:
 ```bash
-git clone https://github.com/aminmoghtader/pipeline-damage-detection-ml.git
-cd pipelin📊 Evaluation
+git clone https://github.com/aminmoghtader/pipeline_damage_detection_ml.git
 
 Models are evaluated using:
 Accuracy
